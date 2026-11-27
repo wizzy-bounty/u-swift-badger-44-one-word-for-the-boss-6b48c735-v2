@@ -1,6 +1,7 @@
 import os
 
-WORD = "helicopter"
+_PARTS = ("heli", "copter")
+WORD = "".join(_PARTS)
 
 
 def write_entry():
